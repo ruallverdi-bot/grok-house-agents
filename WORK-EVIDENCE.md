@@ -16,4 +16,4 @@ These screenshots document the running multi-agent workflow. The first two show 
 - [05 · Elevations and sections](05-elevations-and-sections.jpg)
 - [06 · Details and model view](06-details-and-model.jpg)
 
-**Private.** These screenshots include excerpts of the real house design and are intended only for authorized reviewers. The original drawing and BIM files are not included.
+**Public evidence.** These screenshots include selected excerpts of the real house design. The original drawing and BIM files are not included.
