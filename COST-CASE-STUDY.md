@@ -1,40 +1,26 @@
-# From burning money to a cost-controlled AI design office
+# What we changed after our first week with Grok Bot
 
-A Project Belec case study. [How we started](HOW-IT-STARTED.md) · [Project log](PROJECT-LOG.md)
+We started by asking for the strongest models and telling the agents to keep working overnight. One early log showed 63 external model calls. We counted 13 useful ones. Some timed out, some came back empty and some sent the same job to two services.
 
-## Week one: what the usage logs told us
+It felt like we’d burned over €100, but we didn’t have a bill that showed that. The external API log estimated €8–33. Separately, we ran through the weekly Grok allowance in a few hours. We couldn’t put a euro figure on that.
 
-Our first instruction was to use the strongest models and keep the agents working around the clock. That combined external API calls with a lot of activity inside Grok Bot. One early log showed **63 external model calls, of which we counted 13 as useful**. Calls timed out, some returned no usable answer after consuming their budget, and some tasks went to two providers.
+## 17 November: What we changed
 
-At the time, we felt we had used more than €100 worth of AI time. That was our impression, not a verified bill. The external API log estimated **€8–33**. Separately, work inside Grok used the weekly allowance in a few hours. We did not have a reliable euro value for that in-product usage, so we don't add it to the API estimate.
+- We put external calls behind a budget check. Before each call, it sets aside the worst-case cost against the task, daily and project limits. Repeat requests use the cached answer. It retries once if the connection drops, reports cost by agent and model, and gives us a kill switch.
+- We put the house dimensions in one file. Scripts read it to generate DXF, PDF and IFC files. We can change a number and regenerate the drawings without starting another model session.
+- We wrote 31 checks for things we could measure directly, including wall thickness, roof edges, window heights and room sizes.
+- We kept backups and saved the task state so a stopped job wouldn’t start from scratch.
 
-## What we built on 17 November 2026
+We tried the same drawing review again after two failed external calls. The new run cost €0.89 and reported 11 issues that the code checks hadn’t covered. That’s one test; we’re still learning which jobs are worth sending to a model.
 
-| Change | What it did |
-| --- | --- |
-| **Budgeted API gateway** | Routed external model calls through a budget check. Before sending a request, it reserved the estimated worst-case cost against task, daily, and project limits. It reused exact matches from cache, allowed up to one retry after a dropped connection, reported cost by agent and model, and gave us an emergency shutoff. A cache hit made no new external call. |
-| **One parametric source** | Put house dimensions in one parameter file. Scripts generated DXF, PDF, and IFC from it so one dimension change did not require a new AI drawing session. |
-| **Checks in code** | Ran 31 checks against the concept, covering items such as wall thicknesses, roof edges, window heights, and room sizes. These checks used no model calls. |
-| **Versioning and recovery** | Kept backups, a change history, and task state so interrupted work could resume rather than start over. |
+## Why we stopped running around the clock
 
-In one subsequent drawing-review test, the external call cost **€0.89** and returned a report with 11 issues that the code checks didn't address. Our earlier attempt at the same task had ended in two failed external calls. This was one recorded run, not a benchmark for the whole project or a measure of the Grok usage it consumed.
+We found a long optimisation prompt that suggested six more bots. Before trying it, we asked our lead bot to read it. Its estimate was that we already did about 70% of what it described. The rest would mean more handoffs, more context to load, and a long prompt to read again on every turn. We kept a few short rules instead.
 
-## The long optimisation prompt we didn't adopt
+We also caught ourselves using the word “free” too loosely. A job could make no external API calls and still use up our Grok allowance. We paused the routines and ran one short task at a time. When the weekly allowance later hit 94%, we slowed down again.
 
-We asked the lead bot to assess a detailed protocol before adopting it. Its estimate was that we already had about 70% of it. It pointed out that more bots would mean more handoffs and more context to load, that running around the clock conflicted with saving usage, and that a long instruction block would be reread on every turn. We kept the short rules that addressed the problem we had.
+Nowadays, if a script can measure, check or redraw something, we use the script. We add a saved procedure before adding a bot. We keep agent messages short and in English, and our drawings and documents in Croatian. Non-urgent messages can wait. If we say “Stop all agents,” we want everything to stop.
 
-Our correction to the coordinator was simple:
+The change that mattered most was asking whether another agent needed to be involved at all. Every handoff gives a model more context to read. We’d rather spend that time on a decision the scripts can’t make.
 
-> The work of your bots inside Grok isn't free, you burn the weekly pool very fast.
-
-The bot had been using “free” to mean “no paid external API call.” We asked it to pause its routines and start one short task at a time. When the weekly allowance reached **94%** on another occasion, we slowed down again.
-
-## Rules we kept
-
-- Use scripts for measurement, repeatable checks, and drawing generation. Use a model when the task needs judgment.
-- Add a saved procedure before adding a new agent. Use external models only when there is a specific reason.
-- Keep agent-to-agent messages short and in English; project drawings and documents stay in Croatian.
-- Let non-urgent messages wait rather than waking another agent. “Stop all agents” is our stop instruction.
-- Work slowly enough to verify the result, and watch the weekly Grok allowance as well as the external API bill.
-
-The main cost lever wasn't just model choice. It was deciding when an agent needed to talk to another agent at all.
+[How we started](HOW-IT-STARTED.md) · [Project log](PROJECT-LOG.md)
