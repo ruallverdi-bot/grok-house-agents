@@ -32,4 +32,4 @@ We would use the live project to test narrower handoffs between agents and more 
 
 ## Privacy and reviewer access
 
-This repository is private. The evidence page includes selected screenshots for authorized reviewers. Original drawing files, BIM models, and full project documentation are not included.
+This repository is public. The evidence page includes six selected screenshots. Original drawing files, BIM models, and full project documentation are not included.
