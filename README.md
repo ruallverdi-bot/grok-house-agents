@@ -39,4 +39,4 @@ We use scripts to generate drawings and model files from a shared set of dimensi
 
 We’ve been through several drawing revisions and the model is still taking shape. We don’t yet know how much of this an architect will be able to carry forward or what will need reworking. We’ll find out as we go. The point of the project is to build the house.
 
-[How it started](HOW-IT-STARTED.md) · [Project log](PROJECT-LOG.md) · [Why we added a builder](WHY-WE-ADDED-A-BUILDER.md) · [What we changed after week one](COST-CASE-STUDY.md) · [Agent workspace](01-grok-bot-agents.jpg)
+[How it started](HOW-IT-STARTED.md) · [Project log](PROJECT-LOG.md) · [Independent drawing review](INDEPENDENT-DRAWING-REVIEW.md) · [Why we added a builder](WHY-WE-ADDED-A-BUILDER.md) · [What we changed after week one](COST-CASE-STUDY.md) · [Agent workspace](01-grok-bot-agents.jpg)
