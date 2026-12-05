@@ -4,7 +4,7 @@
 
 MiMo Architects designed the original concept for our family home. We are using a lead Grok Bot and nine specialist agents to develop that concept into drawings, a BIM model, and a coordinated design across disciplines. This is the public notebook of that work. The agents run in Grok Bot, not in this repository.
 
-[How it started](HOW-IT-STARTED.md) · [Read the project log](PROJECT-LOG.md) · [See the agent workspace](01-grok-bot-agents.jpg)
+[How it started](HOW-IT-STARTED.md) · [Project log](PROJECT-LOG.md) · [Cost case study](COST-CASE-STUDY.md) · [Agent workspace](01-grok-bot-agents.jpg)
 
 ## Where we are
 
