@@ -1,37 +1,29 @@
 # Project Belec
 
-**From an architectural concept to a coordinated house design, with Grok Bot.**
+MiMo Architects drew the concept for our family home. We wanted to see how far we could take it before handing the drawings to a licensed architect. So we asked Grok Bot to put together a team.
 
-MiMo Architects designed the original concept for our family home. We are using a lead Grok Bot and nine specialist agents to develop that concept into drawings, a BIM model, and a coordinated design across disciplines. This is the public notebook of that work. The agents run in Grok Bot, not in this repository.
+We started with floor plans and a 3D model. Now we’re on revision D, figuring out how a change to the roof ribs affects the support for the round roof window. On an earlier pass, the drawing reviewer caught an east window that had disappeared from a section. That’s the sort of thing we started keeping notes on here.
 
-[How it started](HOW-IT-STARTED.md) · [Project log](PROJECT-LOG.md) · [Cost case study](COST-CASE-STUDY.md) · [Agent workspace](01-grok-bot-agents.jpg)
+## How we work
 
-## Where we are
+We usually start with a sketch or a comment on a drawing. The lead bot sends it to the relevant agents, and the drawing reviewer checks that the plans, sections and elevations still agree. We make the design decisions; the licensed professionals handle verification and sign-off.
 
-We are refining the concept drawing set. The latest documented work is the handoff into revision D, including changes to the roof ribs and the round roof window. Earlier work includes a kitchen layout revised from our sketch and a drawing set that was rejected, corrected, and reviewed again. [See the decisions and handoffs.](PROJECT-LOG.md)
+- [Project log](PROJECT-LOG.md): the kitchen sketch, the missing window and the roof changes.
+- [How it started](HOW-IT-STARTED.md): our first conversation and how the team grew.
+- [What we changed after week one](COST-CASE-STUDY.md): where the model calls went and what we moved into scripts.
+- [Grok Bot workspace](01-grok-bot-agents.jpg): a look at the agents we use.
 
-## How we use the agents
+## The agents
 
-1. **Start with a decision or a problem.** We give the coordinator a brief, a sketch, or a revision request and tell it what must stay fixed.
-2. **Hand off to the specialists.** The relevant agents work from shared files and revision notes. When one change affects another discipline, we route the change across: for example, roof geometry from architecture to structure and back.
-3. **Review the result.** The review agent compares sheets and sends specific inconsistencies back. Open questions and unsupported assumptions stay visible.
-4. **Keep the decision with people.** Agents propose and coordinate. An agent's “approved” message is not owner sign-off or professional verification. We talk to the coordinator in Croatian; the agents generally use concise English with each other.
-
-## Meet the team
-
-| Agent | Role |
+| Agent | What it does |
 | --- | --- |
-| **Grok Bot** (main) | Coordinates tasks, specialist handoffs, and owner decisions |
-| **Architect** | Architectural development: plans, sections, elevations, details, and DXF drawings |
-| **3D BIM Modeler** | IFC modeling and renders against the concept |
-| **Structural and Energy Design Agent** | Structural concepts, thermal insulation, and nZEB calculations |
-| **Building Services Agent** | HVAC, solar, electrical, plumbing, and ventilation |
-| **Landscape Architect** | Site and garden design, stormwater, planting, and outdoor spaces |
-| **Interior Designer** | Interior layouts, ergonomics, and furniture planning |
-| **Constructability Reviewer** | Constructability and cost realism |
-| **Drawing Review and Cost Estimating Agent** | Quality control, material specifications, and cost estimates |
-| **Lifetime Resident** | Tests usability at different stages of life |
-
-## What is public here
-
-We share selected screenshots and retrospective notes to show how the workflow behaves on a real project, including what it gets wrong. We do not publish the original drawing files, BIM models, or full project documentation. The previews are not for construction.
+| **Grok Bot** | Runs the team and brings open decisions back to us |
+| **Architect** | Develops the plans, sections, elevations and details |
+| **3D BIM Modeler** | Builds the IFC model and produces renders |
+| **Structural and Energy Design Agent** | Works through structure, insulation and energy performance |
+| **Building Services Agent** | Plans heating, ventilation, plumbing, electrical and solar |
+| **Landscape Architect** | Works on the garden, drainage and outdoor spaces |
+| **Interior Designer** | Checks how the rooms, furniture and appliances fit |
+| **Constructability Reviewer** | Asks how the details would actually get built |
+| **Drawing Review and Cost Estimating Agent** | Cross-checks the drawings and tracks materials and costs |
+| **Lifetime Resident** | Looks at how the house would work as we get older |
