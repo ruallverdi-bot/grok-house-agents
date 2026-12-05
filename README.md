@@ -1,5 +1,7 @@
 # Multi-Agent System for Private House Construction
 
+> [**View live project evidence**](WORK-EVIDENCE.md): Grok Bot workspace, an agent coordination example, and selected drawing screenshots.
+
 A running multi-agent workflow built with Grok Bots to coordinate the design of a private family home, based on a concept by MiMo Architects. This repository documents the system; it does not host or run the agents.
 
 ## Agents
@@ -30,4 +32,4 @@ We would use the live project to test narrower handoffs between agents and more 
 
 ## Privacy and reviewer access
 
-Original house plans, BIM files, drawings, renders, technical documents, and personal information are not published or included here. This documentation can be reviewed without access to the project files. A demonstration of the running workflow can be shared privately with the Grok team.
+This repository is private. The evidence page includes selected screenshots for authorized reviewers. Original drawing files, BIM models, and full project documentation are not included.
