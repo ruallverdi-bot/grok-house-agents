@@ -9,6 +9,7 @@ We started with floor plans and a 3D model. Now we’re on revision D, figuring 
 We usually start with a sketch or a comment on a drawing. The lead bot sends it to the relevant agents, and the drawing reviewer checks that the plans, sections and elevations still agree. We make the design decisions; the licensed professionals handle verification and sign-off.
 
 - [Project log](PROJECT-LOG.md): the kitchen sketch, the missing window and the roof changes.
+- [Why we added a builder](WHY-WE-ADDED-A-BUILDER.md): what a site-minded review changed.
 - [How it started](HOW-IT-STARTED.md): our first conversation and how the team grew.
 - [What we changed after week one](COST-CASE-STUDY.md): where the model calls went and what we moved into scripts.
 - [Grok Bot workspace](01-grok-bot-agents.jpg): a look at the agents we use.
