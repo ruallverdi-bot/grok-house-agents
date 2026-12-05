@@ -1,35 +1,37 @@
-# Multi-Agent System for Private House Construction
+# Project Belec
 
-> [**View live project evidence**](WORK-EVIDENCE.md): Grok Bot workspace, an agent coordination example, and selected drawing screenshots.
+**From an architectural concept to a coordinated house design, with Grok Bot.**
 
-A running multi-agent workflow built with Grok Bots to coordinate the design of a private family home, based on a concept by MiMo Architects. This repository documents the system; it does not host or run the agents.
+MiMo Architects designed the original concept for our family home. We are using a lead Grok Bot and nine specialist agents to develop that concept into drawings, a BIM model, and a coordinated design across disciplines. This is the public notebook of that work. The agents run in Grok Bot, not in this repository.
 
-## Agents
+[Read the project log](PROJECT-LOG.md) · [See the agent workspace](01-grok-bot-agents.jpg)
+
+## Where we are
+
+We are refining the concept drawing set. The latest documented work is the handoff into revision D, including changes to the roof ribs and the round roof window. Earlier work includes a kitchen layout revised from our sketch and a drawing set that was rejected, corrected, and reviewed again. [See the decisions and handoffs.](PROJECT-LOG.md)
+
+## How we use the agents
+
+1. **Start with a decision or a problem.** We give the coordinator a brief, a sketch, or a revision request and tell it what must stay fixed.
+2. **Hand off to the specialists.** The relevant agents work from shared files and revision notes. When one change affects another discipline, we route the change across: for example, roof geometry from architecture to structure and back.
+3. **Review the result.** The review agent compares sheets and sends specific inconsistencies back. Open questions and unsupported assumptions stay visible.
+4. **Keep the decision with people.** Agents propose and coordinate. An agent's “approved” message is not owner sign-off or professional verification. We talk to the coordinator in Croatian; the agents generally use concise English with each other.
+
+## Meet the team
 
 | Agent | Role |
 | --- | --- |
 | **Grok Bot** (main) | Coordinates tasks, specialist handoffs, and owner decisions |
-| **Kuća – Arhitekt** | Architectural development: plans, sections, elevations, details, and DXF drawings |
-| **Kuća – 3D BIM modelar** | IFC modeling and renders against the concept |
-| **Kuća – Konstruktor i energetičar** | Structural concepts, thermal insulation, and nZEB calculations |
-| **Kuća – Instalater** | HVAC, solar, electrical, plumbing, and ventilation |
-| **Kuća – Krajobrazni arhitekt** | Site and garden design, stormwater, planting, and outdoor spaces |
-| **Kuća – Dizajner interijera** | Interior layouts, ergonomics, and furniture planning |
-| **Kuća – Voditelj građenja** | Constructability and cost realism |
-| **Kuća – Kontrolor i troškovnik** | Quality control, material specifications, and cost estimates |
-| **Kuća – Stanar kroz život** | Tests usability at different stages of life |
+| **Architect** | Architectural development: plans, sections, elevations, details, and DXF drawings |
+| **3D BIM Modeler** | IFC modeling and renders against the concept |
+| **Structural and Energy Design Agent** | Structural concepts, thermal insulation, and nZEB calculations |
+| **Building Services Agent** | HVAC, solar, electrical, plumbing, and ventilation |
+| **Landscape Architect** | Site and garden design, stormwater, planting, and outdoor spaces |
+| **Interior Designer** | Interior layouts, ergonomics, and furniture planning |
+| **Constructability Reviewer** | Constructability and cost realism |
+| **Drawing Review and Cost Estimating Agent** | Quality control, material specifications, and cost estimates |
+| **Lifetime Resident** | Tests usability at different stages of life |
 
-## How it works
+## What is public here
 
-1. The main coordinator receives a task and passes it to the relevant specialist.
-2. Agents work from shared project files, status, and logs, with cross-review by other models and iterative refinement.
-3. Agents flag missing information instead of inventing it. They propose changes and do not override locked owner decisions.
-4. Communication is in Croatian with the owner and concise English between bots. Project decisions and technical verification remain with people.
-
-## What we would test with Grok for Builders
-
-We would use the live project to test narrower handoffs between agents and more reliable drawing reviews. We would track the time and cost per human-verified finding, including retries, and share reproducible examples of what works and where Grok Bot loses context or produces unsupported findings.
-
-## Privacy and reviewer access
-
-This repository is public. The evidence page includes six selected screenshots. Original drawing files, BIM models, and full project documentation are not included.
+We share selected screenshots and retrospective notes to show how the workflow behaves on a real project, including what it gets wrong. We do not publish the original drawing files, BIM models, or full project documentation. The previews are not for construction.
